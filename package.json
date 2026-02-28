@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-skills",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "youtube-summarizer": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts",
+    "youtube": "bun run src/youtube/cli.ts",
+    "youtube:dev": "bun --watch src/youtube/cli.ts"
+  },
+  "dependencies": {
+    "youtube-transcript": "^1.2.1",
+    "youtubei.js": "^16.0.1",
+    "yt-dlp-wrap": "^2.3.12"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
